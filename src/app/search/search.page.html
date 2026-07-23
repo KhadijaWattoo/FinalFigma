@@ -1,0 +1,145 @@
+<ion-content>
+
+  <ion-list class="full">
+    <ion-grid>
+      <ion-row>
+
+        <ion-col size="10">
+          <ion-list class="oi">
+            <ion-icon name="search-outline" class="hg"></ion-icon>
+            <p class="t">Eggs</p>
+            <ion-icon name="close-circle-outline" class="h"></ion-icon>
+          </ion-list>
+        </ion-col>
+
+        <ion-col size="2">
+          <ion-icon name="options-outline" class="y"></ion-icon>
+        </ion-col>
+
+      </ion-row>
+    </ion-grid>
+  </ion-list>
+
+  <!-- 🔥 FLATTENED GRID (IMPORTANT FIX) -->
+  <ion-grid>
+    <ion-row>
+
+      <!-- LEFT ITEMS -->
+      <ion-col
+        size="6"
+        size-md="4"
+        size-lg="2"
+        *ngFor="let pair of eggPairs">
+
+        <ion-row class="fd space">
+
+          <ion-col size="12" class="hw">
+            <img [src]="pair.left.image" class="w">
+          </ion-col>
+
+          <ion-col size="12" class="kh">
+            {{ pair.left.name }}
+            <br>
+            <span style="font-size: small; color: grey;">
+              {{ pair.left.detail }}
+            </span>
+          </ion-col>
+
+          <ion-col size="12" class="ke">
+            <ion-list class="yq">
+              <span>{{ pair.left.price }}</span>
+
+              <ion-icon
+                name="add-circle"
+                class="ui"
+                [style.opacity]="pair.left.added ? 0.3 : 1"
+                [style.pointerEvents]="pair.left.added ? 'none' : 'auto'"
+                (click)="addToCart(pair.left)">
+              </ion-icon>
+
+            </ion-list>
+          </ion-col>
+
+        </ion-row>
+
+      </ion-col>
+
+      <!-- RIGHT ITEMS -->
+      <ion-col
+        size="6"
+        size-md="4"
+        size-lg="2"
+        *ngFor="let pair of eggPairs">
+
+        <ion-row class="fd">
+
+          <ion-col size="12" class="hw">
+            <img [src]="pair.right.image" class="w">
+          </ion-col>
+
+          <ion-col size="12" class="kh">
+            {{ pair.right.name }}
+            <br>
+            <span style="font-size: small; color: grey;">
+              {{ pair.right.detail }}
+            </span>
+          </ion-col>
+
+          <ion-col size="12" class="ke">
+            <ion-list class="yq">
+              <span>{{ pair.right.price }}</span>
+
+              <ion-icon
+                name="add-circle"
+                class="ui"
+                [style.opacity]="pair.right.added ? 0.3 : 1"
+                [style.pointerEvents]="pair.right.added ? 'none' : 'auto'"
+                (click)="addToCart(pair.right)">
+              </ion-icon>
+
+            </ion-list>
+          </ion-col>
+
+        </ion-row>
+
+      </ion-col>
+
+    </ion-row>
+  </ion-grid>
+
+</ion-content>
+
+<ion-footer class="footer">
+  <ion-toolbar style="color: white;">
+    <ion-grid>
+      <ion-row class="footer-icons">
+
+        <ion-col size="2" class="footer-icon" style="text-align:center;">
+          <ion-icon name="storefront-outline" class="ioi"></ion-icon>
+          <p style="color: green;">shop</p>
+        </ion-col>
+
+        <ion-col size="2.5" class="footer-icon" style="text-align:center;">
+          <ion-icon name="search-outline" class="io"></ion-icon>
+          <p style="color: black;">Explore</p>
+        </ion-col>
+
+        <ion-col size="2" class="footer-icon" style="text-align:center;">
+          <ion-icon name="cart-outline" class="io"></ion-icon>
+          <p style="color: black;">Cart</p>
+        </ion-col>
+
+        <ion-col size="2.5" class="footer-icon" style="text-align:center;">
+          <ion-icon name="heart-outline" class="io"></ion-icon>
+          <p style="color: black;">Favorite</p>
+        </ion-col>
+
+        <ion-col size="2" class="footer-icon" style="text-align:center;">
+          <ion-icon name="person-outline" class="io"></ion-icon>
+          <p style="color: black;">Profile</p>
+        </ion-col>
+
+      </ion-row>
+    </ion-grid>
+  </ion-toolbar>
+</ion-footer>

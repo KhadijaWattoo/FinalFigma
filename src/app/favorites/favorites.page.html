@@ -1,0 +1,76 @@
+<ion-content [fullscreen]="true" class="full">
+  <ion-list class="ew">
+    Favourite
+  </ion-list>
+  <div class="linse"></div>
+
+  <!-- ✅ single grid, single loop -->
+  <ion-grid>
+    <ion-row>
+      <ion-col
+        size="12"
+        size-md="4"
+        *ngFor="let item of favorites; let last = last"
+      >
+        <ion-row class="w">
+          <ion-col size="3">
+            <img [src]="item.image" alt="" [class]="item.imgClass">
+          </ion-col>
+          <ion-col size="6" class="y">
+            {{ item.name }} <br>
+            <span style="font-weight: 100; font-size: smaller; color: #7C7C7C;">{{ item.detail }}</span>
+          </ion-col>
+          <ion-col size="3">
+            <ion-row>
+              <ion-col size="8" class="q">{{ item.price }}</ion-col>
+              <ion-col size="4">
+                <ion-icon name="chevron-forward-outline" class="i"></ion-icon>
+              </ion-col>
+            </ion-row>
+          </ion-col>
+        </ion-row>
+
+        <div class="line" *ngIf="!last"></div>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <div class="linse"></div>
+  <ion-button
+    class="wf"
+    [disabled]="allAdded"
+    (click)="addAllToCart()"
+  >
+    {{ allAdded ? 'Added to Cart ✅' : 'Add All To Cart' }}
+  </ion-button>
+
+</ion-content>
+
+<ion-footer class="footer">
+  <ion-toolbar style="color: white;">
+    <ion-grid>
+      <ion-row class="footer-icons">
+        <ion-col size="2" class="footer-icon" style="text-align:center;">
+          <ion-icon name="storefront-outline" class="ioi"></ion-icon>
+          <p style="color: green;">shop</p>
+        </ion-col>
+        <ion-col size="2.5" class="footer-icon" style="text-align:center;">
+          <ion-icon name="search-outline" class="io"></ion-icon>
+          <p style="color: black;">Explore</p>
+        </ion-col>
+        <ion-col size="2" class="footer-icon" style="text-align:center;">
+          <ion-icon name="cart-outline" class="io"></ion-icon>
+          <p style="color: black;">Cart</p>
+        </ion-col>
+        <ion-col size="2.5" class="footer-icon" style="text-align:center;">
+          <ion-icon name="heart-outline" class="io"></ion-icon>
+          <p style="color: black;">Favorite</p>
+        </ion-col>
+        <ion-col size="2" class="footer-icon" style="text-align:center;">
+          <ion-icon name="person-outline" class="io"></ion-icon>
+          <p style="color: black;">Profile</p>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </ion-toolbar>
+</ion-footer>

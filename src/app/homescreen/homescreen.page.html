@@ -1,0 +1,427 @@
+<ion-content>
+  <div class="body">
+    <ion-list class="pi">
+      <ion-grid>
+        <ion-row>
+          <ion-col size="12" class="i">
+            <img
+              src="../../assets/icon/ChatGPT Image Oct 9, 2025, 01_18_24 PM.png"
+              alt=""
+            />
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+    </ion-list>
+
+    <ion-list
+      style="
+        background: transparent;
+        margin-left: 130px;
+        color: rgb(30, 29, 29);
+      "
+    >
+      Dhaka ,Banaserre
+    </ion-list>
+
+    <ion-list class="se">
+      <ion-icon name="search-outline" class="f"></ion-icon>
+      <span style="color: rgb(93, 92, 92)">Search Store</span>
+    </ion-list>
+
+    <!-- ✅ Banner Swiper -->
+    <swiper-container
+      [breakpoints]="{
+        '360': { slidesPerView: 1, spaceBetween: 3 },
+        '760': { slidesPerView: 3, spaceBetween: 6 },
+        '1121': { slidesPerView: 4, spaceBetween: 2 }
+      }"
+    >
+      <swiper-slide>
+        <ion-list class="we">
+          <ion-grid>
+            <ion-row>
+              <ion-col size="4">
+                <img src="../../assets/icon/f1620a56c996bb044ee5c397586f834cd3bceafe.png" alt="" />
+              </ion-col>
+              <ion-col size="5" style="color: black; font-size: large; font-style: oblique; font-weight: bold;">
+                Fresh Vegetables <br />
+                <span style="color: green; font-style: normal; font-weight: normal;">Get up to 40% OFF</span>
+              </ion-col>
+              <ion-col size="3">
+                <img src="../../assets/icon/3fa414537e5a0d8896edbee3c826e1ab5d6fac7c.png" alt="" class="iw" />
+              </ion-col>
+            </ion-row>
+          </ion-grid>
+        </ion-list>
+      </swiper-slide>
+
+      <swiper-slide>
+        <ion-list class="we">
+          <ion-grid>
+            <ion-row>
+              <ion-col size="4">
+                <img src="../../assets/icon/f1620a56c996bb044ee5c397586f834cd3bceafe.png" alt="" />
+              </ion-col>
+              <ion-col size="5" style="color: black; font-size: large; font-style: oblique; font-weight: bold;">
+                Fresh Vegetables <br />
+                <span style="color: green; font-style: normal; font-weight: normal;">Get up to 40% OFF</span>
+              </ion-col>
+              <ion-col size="3">
+                <img src="../../assets/icon/3fa414537e5a0d8896edbee3c826e1ab5d6fac7c.png" alt="" class="iw" />
+              </ion-col>
+            </ion-row>
+          </ion-grid>
+        </ion-list>
+      </swiper-slide>
+
+      <swiper-slide>
+        <ion-list class="we">
+          <ion-grid>
+            <ion-row>
+              <ion-col size="4">
+                <img src="../../assets/icon/f1620a56c996bb044ee5c397586f834cd3bceafe.png" alt="" />
+              </ion-col>
+              <ion-col size="5" style="color: black; font-size: large; font-style: oblique; font-weight: bold;">
+                Fresh Vegetables <br />
+                <span style="color: green; font-style: normal; font-weight: normal;">Get up to 40% OFF</span>
+              </ion-col>
+              <ion-col size="3">
+                <img src="../../assets/icon/3fa414537e5a0d8896edbee3c826e1ab5d6fac7c.png" alt="" class="iw" />
+              </ion-col>
+            </ion-row>
+          </ion-grid>
+        </ion-list>
+      </swiper-slide>
+
+      <swiper-slide>
+        <ion-list class="we">
+          <ion-grid>
+            <ion-row>
+              <ion-col size="4">
+                <img src="../../assets/icon/f1620a56c996bb044ee5c397586f834cd3bceafe.png" alt="" />
+              </ion-col>
+              <ion-col size="5" style="color: black; font-size: large; font-style: oblique; font-weight: bold;">
+                Fresh Vegetables <br />
+                <span style="color: green; font-style: normal; font-weight: normal;">Get up to 40% OFF</span>
+              </ion-col>
+              <ion-col size="3">
+                <img src="../../assets/icon/3fa414537e5a0d8896edbee3c826e1ab5d6fac7c.png" alt="" class="iw" />
+              </ion-col>
+            </ion-row>
+          </ion-grid>
+        </ion-list>
+      </swiper-slide>
+    </swiper-container>
+
+    <!-- ✅ Exclusive Offer Section -->
+    <ion-list class="bi">
+      Exclusive Offer
+      <span style="color: green; margin-left: 40%; font-weight: normal">See All</span>
+    </ion-list>
+
+    <swiper-container
+      class="product-swiper"
+      style="width: 100%;"
+      [breakpoints]="{
+        '360': { slidesPerView: 2, spaceBetween: 10 },
+        '760': { slidesPerView: 3, spaceBetween: 10 },
+        '1121': { slidesPerView: 4, spaceBetween: 10 }
+      }"
+    >
+      <swiper-slide *ngFor="let product of exclusiveProducts">
+        <ion-row>
+          <ion-col size="12" class="product-card">
+            <ion-row>
+              <ion-col size="12">
+                <img [src]="product.image" alt="" class="qy" />
+              </ion-col>
+              <ion-col class="te">
+                {{ product.name }} <br />
+                <span style="color: grey; margin-top: 10px">{{ product.detail }}</span>
+                <br />
+                <span style="float: left; margin-top: 20px">{{ product.price }}</span>
+                <ion-list class="gh">
+                  <ion-icon
+                    name="add-outline"
+                    class="sh"
+                    [style.opacity]="product.added ? 0.3 : 1"
+                    [style.pointerEvents]="product.added ? 'none' : 'auto'"
+                    (click)="addToCart(product)"
+                  ></ion-icon>
+                </ion-list>
+              </ion-col>
+            </ion-row>
+          </ion-col>
+        </ion-row>
+      </swiper-slide>
+      <swiper-slide *ngFor="let product of exclusiveProducts">
+        <ion-row>
+          <ion-col size="12" class="product-card">
+            <ion-row>
+              <ion-col size="12">
+                <img [src]="product.image" alt="" class="qy" />
+              </ion-col>
+              <ion-col class="te">
+                {{ product.name }} <br />
+                <span style="color: grey; margin-top: 10px">{{ product.detail }}</span>
+                <br />
+                <span style="float: left; margin-top: 20px">{{ product.price }}</span>
+                <ion-list class="gh">
+                  <ion-icon
+                    name="add-outline"
+                    class="sh"
+                    [style.opacity]="product.added ? 0.3 : 1"
+                    [style.pointerEvents]="product.added ? 'none' : 'auto'"
+                    (click)="addToCart(product)"
+                  ></ion-icon>
+                </ion-list>
+              </ion-col>
+            </ion-row>
+          </ion-col>
+        </ion-row>
+      </swiper-slide>
+    </swiper-container>
+
+    <!-- ✅ Best Selling Section -->
+    <ion-list class="bi">
+      Best Selling
+      <span style="color: green; margin-left: 50%; font-weight: normal">See All</span>
+    </ion-list>
+
+    <swiper-container
+      class="product-swiper"
+      style="width: 100%;"
+      [breakpoints]="{
+        '360': { slidesPerView: 2, spaceBetween: 10 },
+        '760': { slidesPerView: 3, spaceBetween: 10 },
+        '1121': { slidesPerView: 4, spaceBetween: 10 }
+      }"
+    >
+      <swiper-slide *ngFor="let product of bestSellingProducts">
+        <ion-row>
+          <ion-col size="12" class="product-card">
+            <ion-row>
+              <ion-col size="12">
+                <img [src]="product.image" alt="" class="qy" />
+              </ion-col>
+              <ion-col class="te">
+                {{ product.name }} <br />
+                <span style="color: grey; margin-top: 10px">{{ product.detail }}</span>
+                <br />
+                <span style="float: left; margin-top: 20px">{{ product.price }}</span>
+                <ion-list class="gh">
+                  <ion-icon
+                    name="add-outline"
+                    class="sh"
+                    [style.opacity]="product.added ? 0.3 : 1"
+                    [style.pointerEvents]="product.added ? 'none' : 'auto'"
+                    (click)="addToCart(product)"
+                  ></ion-icon>
+                </ion-list>
+              </ion-col>
+            </ion-row>
+          </ion-col>
+        </ion-row>
+      </swiper-slide>
+      <swiper-slide *ngFor="let product of bestSellingProducts">
+        <ion-row>
+          <ion-col size="12" class="product-card">
+            <ion-row>
+              <ion-col size="12">
+                <img [src]="product.image" alt="" class="qy" />
+              </ion-col>
+              <ion-col class="te">
+                {{ product.name }} <br />
+                <span style="color: grey; margin-top: 10px">{{ product.detail }}</span>
+                <br />
+                <span style="float: left; margin-top: 20px">{{ product.price }}</span>
+                <ion-list class="gh">
+                  <ion-icon
+                    name="add-outline"
+                    class="sh"
+                    [style.opacity]="product.added ? 0.3 : 1"
+                    [style.pointerEvents]="product.added ? 'none' : 'auto'"
+                    (click)="addToCart(product)"
+                  ></ion-icon>
+                </ion-list>
+              </ion-col>
+            </ion-row>
+          </ion-col>
+        </ion-row>
+      </swiper-slide>
+    </swiper-container>
+
+    <!-- ✅ Groceries Section -->
+    <ion-list class="bi">
+      Groceries
+      <span style="color: green; margin-left: 55%; font-weight: normal">See All</span>
+    </ion-list>
+
+    <!-- ✅ Groceries Category Swiper -->
+    <swiper-container
+      [breakpoints]="{
+        '360': { slidesPerView: 1, spaceBetween: 3 },
+        '760': { slidesPerView: 3, spaceBetween: 6 },
+        '1121': { slidesPerView: 4, spaceBetween: 2 }
+      }"
+    >
+      <swiper-slide>
+        <ion-list class="we">
+          <ion-grid>
+            <ion-row>
+              <ion-col size="4">
+                <img src="../../assets/icon/1c2102c3a571eb7f6999e7478d3a0def185b7b25.png" alt="" />
+              </ion-col>
+              <ion-col size="5" style="color: black; font-size: large; font-style: oblique; font-weight: bold; margin-top: 40px;">
+                Pulses
+              </ion-col>
+              <ion-col size="3"></ion-col>
+            </ion-row>
+          </ion-grid>
+        </ion-list>
+      </swiper-slide>
+
+      <swiper-slide>
+        <ion-list class="we">
+          <ion-grid>
+            <ion-row>
+              <ion-col size="4">
+                <img src="../../assets/icon/1c2102c3a571eb7f6999e7478d3a0def185b7b25.png" alt="" />
+              </ion-col>
+              <ion-col size="5" style="color: black; font-size: large; font-style: oblique; font-weight: bold; margin-top: 40px;">
+                Pulses
+              </ion-col>
+              <ion-col size="3"></ion-col>
+            </ion-row>
+          </ion-grid>
+        </ion-list>
+      </swiper-slide>
+
+      <swiper-slide>
+        <ion-list class="we">
+          <ion-grid>
+            <ion-row>
+              <ion-col size="4">
+                <img src="../../assets/icon/1c2102c3a571eb7f6999e7478d3a0def185b7b25.png" alt="" />
+              </ion-col>
+              <ion-col size="5" style="color: black; font-size: large; font-style: oblique; font-weight: bold; margin-top: 40px;">
+                Pulses
+              </ion-col>
+              <ion-col size="3"></ion-col>
+            </ion-row>
+          </ion-grid>
+        </ion-list>
+      </swiper-slide>
+
+      <swiper-slide>
+        <ion-list class="we">
+          <ion-grid>
+            <ion-row>
+              <ion-col size="4">
+                <img src="../../assets/icon/1c2102c3a571eb7f6999e7478d3a0def185b7b25.png" alt="" />
+              </ion-col>
+              <ion-col size="5" style="color: black; font-size: large; font-style: oblique; font-weight: bold; margin-top: 40px;">
+                Pulses
+              </ion-col>
+              <ion-col size="3"></ion-col>
+            </ion-row>
+          </ion-grid>
+        </ion-list>
+      </swiper-slide>
+    </swiper-container>
+
+    <!-- ✅ Groceries Products Swiper -->
+    <swiper-container
+      class="product-swiper"
+      style="width: 100%;"
+      [breakpoints]="{
+        '360': { slidesPerView: 2, spaceBetween: 10 },
+        '760': { slidesPerView: 3, spaceBetween: 10 },
+        '1121': { slidesPerView: 4, spaceBetween: 10 }
+      }"
+    >
+      <swiper-slide *ngFor="let product of groceryProducts">
+        <ion-row>
+          <ion-col size="12" class="product-card">
+            <ion-row>
+              <ion-col size="12">
+                <img [src]="product.image" alt="" class="qy" />
+              </ion-col>
+              <ion-col class="te">
+                {{ product.name }} <br />
+                <span style="color: grey; margin-top: 10px">{{ product.detail }}</span>
+                <br />
+                <span style="float: left; margin-top: 20px">{{ product.price }}</span>
+                <ion-list class="gh">
+                  <ion-icon
+                    name="add-outline"
+                    class="sh"
+                    [style.opacity]="product.added ? 0.3 : 1"
+                    [style.pointerEvents]="product.added ? 'none' : 'auto'"
+                    (click)="addToCart(product)"
+                  ></ion-icon>
+                </ion-list>
+              </ion-col>
+            </ion-row>
+          </ion-col>
+        </ion-row>
+      </swiper-slide>
+      <swiper-slide *ngFor="let product of groceryProducts">
+        <ion-row>
+          <ion-col size="12" class="product-card">
+            <ion-row>
+              <ion-col size="12">
+                <img [src]="product.image" alt="" class="qy" />
+              </ion-col>
+              <ion-col class="te">
+                {{ product.name }} <br />
+                <span style="color: grey; margin-top: 10px">{{ product.detail }}</span>
+                <br />
+                <span style="float: left; margin-top: 20px">{{ product.price }}</span>
+                <ion-list class="gh">
+                  <ion-icon
+                    name="add-outline"
+                    class="sh"
+                    [style.opacity]="product.added ? 0.3 : 1"
+                    [style.pointerEvents]="product.added ? 'none' : 'auto'"
+                    (click)="addToCart(product)"
+                  ></ion-icon>
+                </ion-list>
+              </ion-col>
+            </ion-row>
+          </ion-col>
+        </ion-row>
+      </swiper-slide>
+    </swiper-container>
+
+  </div>
+</ion-content>
+ 
+<ion-footer class="footer">
+  <ion-toolbar style="color: white">
+    <ion-grid>
+      <ion-row class="footer-icons">
+        <ion-col size="2" class="footer-icon" style="text-align: center">
+          <ion-icon name="storefront-outline" class="ioi"></ion-icon>
+          <p style="color: green">shop</p>
+        </ion-col>
+        <ion-col size="2.5" class="footer-icon" style="text-align: center">
+          <ion-icon name="search-outline" class="io"></ion-icon>
+          <p style="color: black">Explore</p>
+        </ion-col>
+        <ion-col size="2" class="footer-icon" style="text-align: center">
+          <ion-icon name="cart-outline" class="io"></ion-icon>
+          <p style="color: black">Cart</p>
+        </ion-col>
+        <ion-col size="2.5" class="footer-icon" style="text-align: center">
+          <ion-icon name="heart-outline" class="io"></ion-icon>
+          <p style="color: black">Favorite</p>
+        </ion-col>
+        <ion-col size="2" class="footer-icon" style="text-align: center">
+          <ion-icon name="person-outline" class="io"></ion-icon>
+          <p style="color: black">Profile</p>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </ion-toolbar>
+</ion-footer>

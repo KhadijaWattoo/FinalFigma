@@ -1,0 +1,44 @@
+.bdy{
+    width: 100%;
+    height: 100%;
+    --background: transparent;
+    background-image:url(../../assets/icon/groceries-delivery-man-green-uniform-food-box-hands-130686606.webp);
+    background-size: cover;
+    background-position: center;
+}
+.list{
+    height: 100%;
+    width: 100%;
+    background: transparent;
+}
+.co{
+    width: 100%;
+    margin-top: 450px;
+}
+ .re{
+  display: block;
+  margin: 0 auto;
+  width: 100px;     /* image chhoti karne ke liye width set karein */
+  height: auto; 
+ }
+ .qw{
+ width: 400px;
+    background: transparent;
+  
+ }
+ .we{
+    text-align: center;
+    background: transparent;
+    font-size: 30px;
+ }
+ .ge{
+    margin-left: 20px;
+    background: transparent;
+ }
+ .gt{
+    background: transparent;
+     display: flex;
+  justify-content: center; /* centers horizontally */
+  align-items: center;   
+   
+ }

@@ -1,0 +1,198 @@
+.fu{
+    --background: white;
+}
+.hy{
+    width: 100%;
+    min-height: 100%;
+    background: white;
+}
+
+.hy-end{
+    color: black;
+    display: flex;
+    justify-content: end;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+ion-content {
+  --background: white;
+}
+.i{
+    background: rgb(225, 224, 224);
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+}
+.i img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.te{
+    margin-top: 20px;
+    font-size: 24px;
+    background: transparent;
+    color: black;
+    font-weight: bold;
+}
+.ye{
+   
+    color:gray;
+    // border: solid red;
+}
+.ic{
+   margin-left: 75px;
+}
+.wq{
+    margin-top: none;
+    margin-left: 10px;
+    color: gray;
+    background: transparent;
+}
+ 
+/* ✅ REMOVED global "ion-col { display:flex; ... }" rule —
+   it was forcing every column on the page (including the
+   Product Detail / Nutritions / Review / Button column) into
+   a horizontal flex row, which squished/overlapped content on
+   narrow screens. Use the scoped class below only where you
+   actually want a horizontal flex column. */
+.flex-col {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 20px;
+}
+
+.er{
+    border: solid rgb(232, 232, 232);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    background: transparent;
+    color: black;
+}
+.hy{
+    color: black;
+    display: flex;
+    justify-content: end;
+    font-weight: bold;
+    font-size: 24px;
+}
+.line{
+   width: 90%;
+    margin: 20px auto 0 auto; 
+    border-left: none;
+    border-top: none;
+    border-right: none;
+    border-bottom: 1px solid gray;
+    background: transparent;
+}
+.h{
+     margin-left: 60%;
+     font-size: larger;
+     margin-top: 7px;
+     
+}
+.g{
+    font-size:medium;
+    color: black;
+    background: transparent;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.fe{
+    color: gray;
+    margin-top: 15px;
+    background: transparent;
+    margin-left: 20px;
+}
+.ge{
+    background: transparent;
+    margin-top: 20px;
+    // border: solid hotpink;
+    color: black;
+}
+.col {
+  display: flex;
+  align-items: center;
+}
+
+.kl {
+  margin-left: auto;   
+}
+.right-col {
+  display: flex;                 
+  justify-content: flex-end;     
+  align-items: center;         
+  gap: 8px; 
+//   border: solid hotpink;                   
+}
+
+.hq {
+  display: inline-flex;           
+  background: rgb(203, 203, 203);
+  border-radius: 10px;
+  padding: 4px 8px;
+  font-size: 12px;
+  margin-left: 95px;   
+//    border: solid lawngreen;            
+}
+.w{
+    // border: solid aquamarine;
+    background: transparent;
+    margin-top: 20px;
+    color: black;
+}
+.qa{
+    margin-left: 0px;
+}
+ .wx{
+    
+     padding: 0 6px;
+  margin-right: 6px;  
+  width: auto;
+    height: 50px;
+    background: transparent;
+    
+     
+ }
+ .xc{
+    border: none;
+    height: 50px;
+    width: 40px;
+    background: transparent;
+    margin-left: 5px;
+    }
+    .ix{
+          margin-top: 15px;
+        float: right;
+        font-size: 20px;
+        color: #F3603F;
+        --background-color: #F3603F;
+    }
+    .ixi{
+        margin-top: 15px;
+        float: right;
+        font-size: 20px;
+        color: #F3603F;
+        --background-color: #F3603F;
+        margin-right: 7px;
+    }
+    .gu{
+        font-size: 24px;
+        margin-top: 10px;
+        margin-left: 20px;
+    }
+    .btn{
+        width: 90%;
+        --color: #f8f9f8;
+        --background: #53B175;
+        margin-left: 20px;
+    }

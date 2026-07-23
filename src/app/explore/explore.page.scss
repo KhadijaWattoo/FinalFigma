@@ -1,0 +1,186 @@
+.st{
+    width: 100%;
+    height: 100%;
+    --background: white;
+}
+.rt{
+    // border: solid brown;
+    height: 100px;
+    background: transparent;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hg{
+    // border: solid black;
+    height: 50px;
+    background: #F2F3F2;
+    width: 90%;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+.h{
+    color: black;
+    font-size: 20px;
+    margin-top: 13px;
+    margin-left: 10px;
+}
+ .es{
+    color: #7C7C7C;
+    margin-left: 8px;
+    
+ }
+   
+  
+  
+
+.ti{
+   border: solid #F7A593;
+  background: #F7A59340;
+  border-radius: 10px;
+  color: black;
+  font-size: medium;
+  font-size: 20px;
+  font-weight:600;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 170px; 
+}
+.ik{
+    border: solid #53B175B2;
+  background: #53B1751A;
+  border-radius: 10px;
+  color: black;
+  font-size: medium;
+  font-size: 20px;
+  font-weight:600;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 170px; 
+}
+.jh{
+    border: solid #F8A44CB2;
+  background: #F8A44C1A;
+  border-radius: 10px;
+  color: black;
+  font-size: medium;
+  font-size: 20px;
+  font-weight:600;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 170px; 
+}
+.bh{
+   border: solid #D3B0E0;
+  background: #D3B0E040;
+  border-radius: 10px;
+  color: black;
+  font-size: medium;
+  font-size: 20px;
+  font-weight:600;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 170px;
+}
+.bi{
+   border: solid #FDE598;
+  background: #FDE59840;
+  border-radius: 10px;
+  color: black;
+  font-size: medium;
+  font-size: 20px;
+  font-weight:600;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 170px;
+}
+.hi{
+   border: solid#B7DFF5;
+  background: #B7DFF540;
+  border-radius: 10px;
+  color: black;
+  font-size: medium;
+  font-size: 20px;
+  font-weight:600;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 170px;
+}
+.op{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.img-small {
+  width: 100px;     /* size adjust karo */
+  height: auto;    /* ratio maintain rahe */
+  display: block;
+  margin: auto;    /* center ke liye */
+}
+ion-footer {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+
+  --border-width: 0 !important;
+  --border-color: transparent !important;
+}
+
+/* REMOVE IONIC DEFAULT TOP LINE */
+ion-footer::before {
+  display: none !important;
+}
+
+/* MAIN FOOTER NAVBAR */
+ion-footer ion-toolbar {
+  --background: #ffffff !important;
+
+  border-radius: 20px 20px 0 0; /* ONLY TOP ROUND */
+
+  overflow: hidden;
+
+  width: 100%;
+  margin: 0;
+
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.08);
+
+  border: none !important;
+  --border-width: 0 !important;
+
+  --padding-start: 0;
+  --padding-end: 0;
+  --min-height: auto;
+}
+
+/* FOOTER ICONS ROW */
+.footer-icons {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+  padding: 8px 0;
+}
+
+/* NORMAL ICON */
+.io {
+  font-size: 24px;
+  color: black;
+}
+
+/* ACTIVE ICON */
+.ioi {
+  font-size: 24px;
+  color: #53B175;
+}
+
+/* ACTIVE TEXT + ICON */
+ion-footer .active ion-icon,
+ion-footer .active p {
+  color: #53B175;
+}
+
+/* REMOVE CONTENT SHADOW */
+ion-content::part(scroll) {
+  box-shadow: none !important;
+}
+
+/* OPTIONAL SMALL TEXT FIX */
+.footer-icon p {
+  margin-top: 2px;
+  font-size: 12px;
+}

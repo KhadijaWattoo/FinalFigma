@@ -1,0 +1,105 @@
+<ion-content [fullscreen]="true" class="re">
+
+  <ion-list class="yt">
+    <ion-grid>
+      <ion-row>
+        <ion-col size="2">
+          <ion-icon name="chevron-back-outline"></ion-icon>
+        </ion-col>
+
+        <ion-col size="6">
+          <span style="margin-left: 60px; font-weight: 500;">
+            Beverages
+          </span>
+        </ion-col>
+
+        <ion-col size="3">
+          <ion-icon name="options-outline" class="j"></ion-icon>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </ion-list>
+
+  <!-- 🔥 FLATTENED LOOP (IMPORTANT CHANGE) -->
+  <ion-grid>
+    <ion-row>
+
+      <!-- LEFT CARD -->
+      <ion-col
+        size="6"
+        size-md="4"
+        size-lg="2"
+        *ngFor="let pair of beveragePairs; let i = index">
+
+        <!-- LEFT ITEM -->
+        <ion-row class="fd space">
+          <ion-col size="12" class="hw">
+            <img [src]="pair.left.image" class="w">
+          </ion-col>
+
+          <ion-col size="12" class="kh">
+            <span [innerHTML]="pair.left.name"></span>
+            <br>
+            <span style="font-size: small; color: grey;">
+              {{ pair.left.detail }}
+            </span>
+          </ion-col>
+
+          <ion-col size="12" class="ke">
+            <ion-list class="yq">
+              <span>{{ pair.left.price }}</span>
+
+              <ion-icon
+                name="add-circle"
+                class="ui"
+                [style.opacity]="pair.left.added ? 0.3 : 1"
+                [style.pointerEvents]="pair.left.added ? 'none' : 'auto'"
+                (click)="addToCart(pair.left)">
+              </ion-icon>
+            </ion-list>
+          </ion-col>
+        </ion-row>
+
+      </ion-col>
+
+      <!-- RIGHT CARD -->
+      <ion-col
+        size="6"
+        size-md="4"
+        size-lg="2"
+        *ngFor="let pair of beveragePairs">
+
+        <ion-row class="fd">
+          <ion-col size="12" class="hw">
+            <img [src]="pair.right.image" class="w">
+          </ion-col>
+
+          <ion-col size="12" class="kh">
+            <span [innerHTML]="pair.right.name"></span>
+            <br>
+            <span style="font-size: small; color: grey;">
+              {{ pair.right.detail }}
+            </span>
+          </ion-col>
+
+          <ion-col size="12" class="ke">
+            <ion-list class="yq">
+              <span>{{ pair.right.price }}</span>
+
+              <ion-icon
+                name="add-circle"
+                class="ui"
+                [style.opacity]="pair.right.added ? 0.3 : 1"
+                [style.pointerEvents]="pair.right.added ? 'none' : 'auto'"
+                (click)="addToCart(pair.right)">
+              </ion-icon>
+            </ion-list>
+          </ion-col>
+        </ion-row>
+
+      </ion-col>
+
+    </ion-row>
+  </ion-grid>
+
+</ion-content>

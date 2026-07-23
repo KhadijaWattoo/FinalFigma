@@ -1,0 +1,69 @@
+<ion-content [fullscreen]="true" class="st">
+  <ion-list class="rt">Find Products</ion-list>
+
+  <ion-list class="hg">
+    <ion-icon name="search-outline" class="h"></ion-icon>
+    <span class="es">Search Store</span>
+  </ion-list>
+
+  <ion-list style="margin-top: 10px; background: transparent;">
+    <ion-grid>
+      <ion-row>
+        <!-- Responsive columns -->
+        <ion-col
+          size="6"
+          size-md="4"
+          size-lg="2"
+          *ngFor="let category of categories">
+
+          <ion-row [class]="category.colorClass">
+            <ion-col size="12">
+              <img [src]="category.image" alt="" class="img-small">
+            </ion-col>
+
+            <ion-col
+              size="12"
+              class="op"
+              [innerHTML]="category.name">
+            </ion-col>
+
+          </ion-row>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </ion-list>
+
+</ion-content>
+
+<ion-footer class="footer">
+  <ion-toolbar style="color: white;">
+    <ion-grid>
+      <ion-row class="footer-icons">
+        <ion-col size="2" class="footer-icon" style="text-align:center;">
+          <ion-icon name="storefront-outline" class="ioi"></ion-icon>
+          <p style="color: green;">shop</p>
+        </ion-col>
+
+        <ion-col size="2.5" class="footer-icon" style="text-align:center;">
+          <ion-icon name="search-outline" class="io"></ion-icon>
+          <p style="color: black;">Explore</p>
+        </ion-col>
+
+        <ion-col size="2" class="footer-icon" style="text-align:center;">
+          <ion-icon name="cart-outline" class="io"></ion-icon>
+          <p style="color: black;">Cart</p>
+        </ion-col>
+
+        <ion-col size="2.5" class="footer-icon" style="text-align:center;">
+          <ion-icon name="heart-outline" class="io"></ion-icon>
+          <p style="color: black;">Favorite</p>
+        </ion-col>
+
+        <ion-col size="2" class="footer-icon" style="text-align:center;">
+          <ion-icon name="person-outline" class="io"></ion-icon>
+          <p style="color: black;">Profile</p>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </ion-toolbar>
+</ion-footer>

@@ -1,0 +1,251 @@
+/* =========================
+   GLOBAL PAGE FIX
+========================= */
+
+html,
+body,
+ion-app,
+ion-page,
+ion-content {
+  --background: #ffffff !important;
+  background: #ffffff !important;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* REMOVE BLACK FOOTER SPACE */
+.custom-content::part(scroll) {
+  padding-bottom: 0 !important;
+}
+
+/* REMOVE IONIC RESERVED SPACE */
+ion-content {
+  --offset-bottom: 0px !important;
+  --background: #ffffff !important;
+}
+
+/* REMOVE EXTRA BACKGROUND */
+ion-content::part(background) {
+  background: #ffffff !important;
+}
+
+/* =========================
+   PAGE CONTENT
+========================= */
+
+.full {
+  width: 100%;
+  background: white !important;
+  --background: white !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* SEARCH BAR */
+.oi {
+  width: 95%;
+  height: 35px;
+  background: rgb(227, 226, 226);
+  border-radius: 10px;
+  margin-left: 10px;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.hg {
+  color: black;
+  margin-left: 10px;
+}
+
+.h {
+  color: whitesmoke;
+  margin-left: auto;
+  margin-right: 10px;
+  background: transparent;
+}
+
+.t {
+  margin-left: 10px;
+  color: black;
+}
+
+.y {
+  color: black;
+  margin-top: 20px;
+  margin-left: 10px;
+}
+
+/* PRODUCT CARD */
+.hw {
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.kh {
+  height: 50px;
+  color: black;
+}
+
+.ke {
+  height: 70px;
+}
+
+.detail {
+  font-size: small;
+  color: grey;
+}
+
+.w {
+  height: 89px;
+  width: 65px;
+}
+
+.fd {
+  height: 250px;
+  border: 1px solid #E2E2E2;
+  border-radius: 10px;
+  background: white;
+}
+
+/* CARD FOOTER */
+.yq {
+  background: transparent;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: none !important;
+}
+
+.ui {
+  margin-left: 10px;
+  font-size: 44px;
+  color: #53B175;
+}
+
+.row-fix {
+  justify-content: space-between;
+}
+
+.space {
+  padding: 6px;
+}
+
+/* =========================
+   FOOTER - FULL BOX REMOVAL
+========================= */
+
+/* STEP 1: Kill safe area from the ROOT */
+:root {
+  --ion-safe-area-bottom: 0px !important;
+}
+
+/* STEP 2: Kill it on ion-app level too */
+ion-app {
+  --ion-safe-area-bottom: 0px !important;
+  background: #ffffff !important;
+  --background: #ffffff !important;
+}
+
+/* STEP 3: Remove all spacing from footer itself */
+ion-footer {
+  background: #ffffff !important;
+  --background: #ffffff !important;
+  border: none !important;
+  box-shadow: none !important;
+  --border-width: 0 !important;
+  --border-color: transparent !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  padding-bottom: 0 !important;
+  --padding-bottom: 0px !important;
+  --ion-safe-area-bottom: 0px !important;
+}
+
+/* STEP 4: Remove Ionic hairline completely */
+ion-footer::before,
+ion-footer::after,
+.footer-md::before,
+.footer-ios::before {
+  display: none !important;
+  background: transparent !important;
+  height: 0 !important;
+  content: none !important;
+}
+
+/* STEP 5: Toolbar - zero out all padding and safe area */
+ion-footer ion-toolbar {
+  --background: #ffffff !important;
+  background: #ffffff !important;
+  border-radius: 20px 20px 0 0;
+  border: none !important;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);
+  --padding-start: 0;
+  --padding-end: 0;
+  --padding-top: 0;
+  --padding-bottom: 0px !important;
+  padding-bottom: 0px !important;
+  --min-height: auto;
+  --ion-safe-area-bottom: 0px !important;
+  margin: 0 !important;
+}
+
+/* STEP 6: Target Ionic's shadow DOM parts directly */
+ion-footer ion-toolbar::part(background) {
+  background: #ffffff !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+ion-footer ion-toolbar::part(native) {
+  background: #ffffff !important;
+  padding-bottom: 0px !important;
+  border: none !important;
+}
+
+/* STEP 7: Legacy class selectors */
+.toolbar-background,
+.toolbar-container {
+  background: #ffffff !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* =========================
+   FOOTER ICONS
+========================= */
+
+.footer-icons {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.footer-icon {
+  text-align: center;
+}
+
+.io {
+  font-size: 24px;
+  color: black;
+}
+
+.ioi {
+  font-size: 24px;
+  color: #53B175;
+}
+
+.footer-icon p {
+  margin-top: 2px;
+  font-size: 12px;
+  color: black;
+}

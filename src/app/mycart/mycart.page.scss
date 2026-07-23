@@ -1,0 +1,173 @@
+.hl{
+    width: 100%;
+    --background: white;
+}
+.yt{
+    width: 100%;
+    height: 50px;
+    margin-top: 50px;
+    background: transparent;
+    color: black;
+    text-align: center;
+    font-weight: 300;
+    font-size: 25px;
+}
+.line{
+   width: 100%;
+    margin: 20px auto 0 auto; 
+    
+    border-top: none;
+  
+    border-bottom: 1px solid gray;
+    background: transparent;
+}
+ 
+ 
+.q{
+    color: grey;
+    font-size: large;
+     
+    text-align: center;
+}
+.gt{
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+     
+}
+.aq{
+    color: grey;
+    font-size: 10px;
+}
+.yw{
+    width: 50px;
+    height: 35px;
+    display: inline-block;
+    text-align: center;
+    color: black;
+    background: transparent;
+}
+.yiw{
+    width: 40px;
+    height: 37px;
+    display: inline-block;
+    border-radius: 15px;
+    background: transparent;
+     
+    text-align: center;
+    border: solid #E2E2E2;
+}
+.sa{
+      border-left: none;
+    border-top: none;
+    border-right: none;
+    border-bottom: 1px solid gray; 
+    background: transparent;
+    width: 100%;
+    margin: 20px auto 0 auto;
+}
+.tr{
+    width: 90%;
+    margin-left: 20px;
+    --background: #53B175;
+    --border-radius: 20px;
+}
+.text{
+    width: 50px;
+    color: #FCFCFC;
+    background: #489E67;
+    border-radius: 7px;
+    font-size: xx-small;
+    height: 20px;
+    text-align: center;
+}
+.uw{
+    color: #FCFCFC;
+    text-align: center;
+}
+.line {
+  width: 95%;
+  margin-left: 10px;
+  height: 1px;
+  background-color: #E2E2E2;
+  box-shadow: 0 2px 4px rgba(224, 223, 223, 0.2);
+}
+.linse{
+    width: 100%;
+  
+  height: 1px;
+  background-color: #E2E2E2;
+  box-shadow: 0 2px 4px rgba(224, 223, 223, 0.2);
+}
+ion-footer {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+
+  --border-width: 0 !important;
+  --border-color: transparent !important;
+}
+
+/* REMOVE IONIC DEFAULT TOP LINE */
+ion-footer::before {
+  display: none !important;
+}
+
+/* MAIN FOOTER NAVBAR */
+ion-footer ion-toolbar {
+  --background: #ffffff !important;
+
+  border-radius: 20px 20px 0 0; /* ONLY TOP ROUND */
+
+  overflow: hidden;
+
+  width: 100%;
+  margin: 0;
+
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.08);
+
+  border: none !important;
+  --border-width: 0 !important;
+
+  --padding-start: 0;
+  --padding-end: 0;
+  --min-height: auto;
+}
+
+/* FOOTER ICONS ROW */
+.footer-icons {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+  padding: 8px 0;
+}
+
+/* NORMAL ICON */
+.io {
+  font-size: 24px;
+  color: black;
+}
+
+/* ACTIVE ICON */
+.ioi {
+  font-size: 24px;
+  color: #53B175;
+}
+
+/* ACTIVE TEXT + ICON */
+ion-footer .active ion-icon,
+ion-footer .active p {
+  color: #53B175;
+}
+
+/* REMOVE CONTENT SHADOW */
+ion-content::part(scroll) {
+  box-shadow: none !important;
+}
+
+/* OPTIONAL SMALL TEXT FIX */
+.footer-icon p {
+  margin-top: 2px;
+  font-size: 12px;
+}
